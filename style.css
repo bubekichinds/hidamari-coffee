@@ -145,6 +145,27 @@ img {
   margin: 0;
 }
 
+/* よくある質問 */
+.faq {
+  margin: 0;
+}
+
+.faq dt {
+  padding-top: 12px;
+  font-weight: bold;
+}
+
+.faq dt::before {
+  content: "Q. ";
+  color: #2f5bd3;
+}
+
+.faq dd {
+  margin: 4px 0 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #ebebeb;
+}
+
 /* フッター */
 .footer {
   margin-top: 64px;
